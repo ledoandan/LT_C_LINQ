@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\225\\LT_C#\\BT_LINQ\\BT_LINQ_Bai1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9C667D0-5A11-4D36-899B-4D2882A335F9}|..\\BT_LINQ_Bai12\\BT_LINQ_Bai12.csproj|d:\\225\\lt_c#\\bt_linq\\bt_linq_bai12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C43D47B-D182-489D-AD34-3C0FF66C2CEB}|..\\BT_LINQ_Bai11\\BT_LINQ_Bai11.csproj|d:\\225\\lt_c#\\bt_linq\\bt_linq_bai11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933772A6-401B-40D2-B479-B4A379987CF9}|..\\BT_LINQ_Bai10\\BT_LINQ_Bai10.csproj|d:\\225\\lt_c#\\bt_linq\\bt_linq_bai10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\225\\LT_C#\\BT_LINQ\\BT_LINQ_Bai12\\Program.cs",
+              "RelativeDocumentMoniker": "..\\BT_LINQ_Bai12\\Program.cs",
+              "ToolTip": "D:\\225\\LT_C#\\BT_LINQ\\BT_LINQ_Bai12\\Program.cs*",
+              "RelativeToolTip": "..\\BT_LINQ_Bai12\\Program.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowB4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T17:12:07.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\225\\LT_C#\\BT_LINQ\\BT_LINQ_Bai11\\Program.cs",
+              "RelativeDocumentMoniker": "..\\BT_LINQ_Bai11\\Program.cs",
+              "ToolTip": "D:\\225\\LT_C#\\BT_LINQ\\BT_LINQ_Bai11\\Program.cs",
+              "RelativeToolTip": "..\\BT_LINQ_Bai11\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwCEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T17:05:53.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\225\\LT_C#\\BT_LINQ\\BT_LINQ_Bai10\\Program.cs",
+              "RelativeDocumentMoniker": "..\\BT_LINQ_Bai10\\Program.cs",
+              "ToolTip": "D:\\225\\LT_C#\\BT_LINQ\\BT_LINQ_Bai10\\Program.cs",
+              "RelativeToolTip": "..\\BT_LINQ_Bai10\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwB8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T17:01:31.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="../BT_LINQ_Bai10/BT_LINQ_Bai10.csproj" Id="933772a6-401b-40d2-b479-b4a379987cf9" />
+  <Project Path="../BT_LINQ_Bai11/BT_LINQ_Bai11.csproj" Id="1c43d47b-d182-489d-ad34-3c0ff66c2ceb" />
+  <Project Path="../BT_LINQ_Bai12/BT_LINQ_Bai12.csproj" Id="c9c667d0-5a11-4d36-899b-4d2882a335f9" />
+  <Project Path="../BT_LINQ_Bai2/BT_LINQ_Bai2.csproj" Id="ddc9f2da-fc0f-4a5f-9923-ff34f614faeb" />
+  <Project Path="../BT_LINQ_Bai3/BT_LINQ_Bai3.csproj" Id="98c43a13-5a4a-427a-b271-8eb5a790284f" />
+  <Project Path="../BT_LINQ_Bai4/BT_LINQ_Bai4.csproj" Id="8d679763-2824-4de8-a412-3c244e8a9e78" />
+  <Project Path="../BT_LINQ_Bai5/BT_LINQ_Bai5.csproj" Id="c898baf7-ae18-4c50-b6d9-1877081d4973" />
+  <Project Path="../BT_LINQ_Bai6/BT_LINQ_Bai6.csproj" Id="3566cd17-a363-4e53-8d13-0ecfc179a516" />
+  <Project Path="../BT_LINQ_Bai7/BT_LINQ_Bai7.csproj" Id="ceaa9d2d-b52d-4513-a9fe-48ff1d71f5af" />
+  <Project Path="../BT_LINQ_Bai8/BT_LINQ_Bai8.csproj" Id="52e0d056-1e00-4f01-8ebe-3a8c312e5cc2" />
+  <Project Path="../BT_LINQ_Bai9/BT_LINQ_Bai9.csproj" Id="a43d83b9-fdb9-408f-8c1e-9ae52b58c719" />
+  <Project Path="BT_LINQ_Bai1.csproj" Id="3a20e386-d072-4fe6-8e7a-c8a8eff33d6e" />
+</Solution>
