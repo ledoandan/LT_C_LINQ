@@ -1,0 +1,7 @@
+D:\225\LT_C#\BT_LINQ\BaiTapTrenLop\bin\Debug\BaiTapTrenLop.exe.config
+D:\225\LT_C#\BT_LINQ\BaiTapTrenLop\bin\Debug\BaiTapTrenLop.exe
+D:\225\LT_C#\BT_LINQ\BaiTapTrenLop\bin\Debug\BaiTapTrenLop.pdb
+D:\225\LT_C#\BT_LINQ\BaiTapTrenLop\obj\Debug\BaiTapTrenLop.csproj.AssemblyReference.cache
+D:\225\LT_C#\BT_LINQ\BaiTapTrenLop\obj\Debug\BaiTapTrenLop.csproj.CoreCompileInputs.cache
+D:\225\LT_C#\BT_LINQ\BaiTapTrenLop\obj\Debug\BaiTapTrenLop.exe
+D:\225\LT_C#\BT_LINQ\BaiTapTrenLop\obj\Debug\BaiTapTrenLop.pdb
