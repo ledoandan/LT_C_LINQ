@@ -1,0 +1,7 @@
+D:\225\LT_C#\BT_LINQ\BT_LINQ_Bai17\bin\Debug\BT_LINQ_Bai17.exe.config
+D:\225\LT_C#\BT_LINQ\BT_LINQ_Bai17\bin\Debug\BT_LINQ_Bai17.exe
+D:\225\LT_C#\BT_LINQ\BT_LINQ_Bai17\bin\Debug\BT_LINQ_Bai17.pdb
+D:\225\LT_C#\BT_LINQ\BT_LINQ_Bai17\obj\Debug\BT_LINQ_Bai17.csproj.AssemblyReference.cache
+D:\225\LT_C#\BT_LINQ\BT_LINQ_Bai17\obj\Debug\BT_LINQ_Bai17.csproj.CoreCompileInputs.cache
+D:\225\LT_C#\BT_LINQ\BT_LINQ_Bai17\obj\Debug\BT_LINQ_Bai17.exe
+D:\225\LT_C#\BT_LINQ\BT_LINQ_Bai17\obj\Debug\BT_LINQ_Bai17.pdb
